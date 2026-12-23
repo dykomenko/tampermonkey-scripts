@@ -2,6 +2,14 @@
 
 Personal browser userscripts.
 
+## MakerWorld — английское название модели
+
+[Установить в Tampermonkey](https://raw.githubusercontent.com/dykomenko/tampermonkey-scripts/main/makerworld-english-title.user.js) и обновить [страницу модели](https://makerworld.com/ru/models/1354620-mtb-mud-guard-mudguard-seat-fender#profileId-1397964).
+
+Под русским названием появляется строка **EN**. Текст можно выделять, а кнопка «Копировать» копирует название целиком. Подчёркнутые слова из тегов модели, например **mud guard**, открывают поиск MakerWorld в новой вкладке.
+
+Скрипт сразу показывает слова из адреса и пробует уточнить название на английской странице той же модели без отправки cookies. Если она недоступна, остаётся вариант из адреса. Источник можно узнать, наведя курсор на **EN**. Совпадающие названия не дублируются.
+
 ## Hexlet My: middle-click lesson rows
 
 Opens lesson rows in Hexlet `/my` progress modals in a new background tab with the middle mouse button.
